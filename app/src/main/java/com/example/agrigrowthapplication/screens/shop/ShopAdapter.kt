@@ -12,7 +12,7 @@ import com.example.agrigrowthapplication.data.Shop
 
 class ShopAdapter(private val shops: List<Shop>, private val photoUrlBuilder: (String) -> String) : RecyclerView.Adapter<ShopAdapter.ShopViewHolder>() {
 
-    inner class ShopViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
+    class ShopViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
         val photo: ImageView = itemView.findViewById(R.id.imgShop)
         val name: TextView = itemView.findViewById(R.id.txtShopName)
         val address: TextView = itemView.findViewById(R.id.txtShopAddress)

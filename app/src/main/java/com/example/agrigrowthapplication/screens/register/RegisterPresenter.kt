@@ -18,7 +18,7 @@ class RegisterPresenter (private val view: RegisterContract.View, private val mo
             view.showMessage("Please fill all fields")
             return
         }
-        model.register(user);
+        model.register(user)
         view.showMessage("Registration Successful")
         view.clearFields()
         view.navigatetoLogin()

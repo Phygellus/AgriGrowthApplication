@@ -13,6 +13,6 @@ data class Crop(
         this.health=status
     }
     fun updateAge(){
-        this.age++;
+        this.age++
     }
 }
