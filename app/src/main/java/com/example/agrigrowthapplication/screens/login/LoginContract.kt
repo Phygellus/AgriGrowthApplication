@@ -1,7 +1,4 @@
 package com.example.agrigrowthapplication.screens.login
-
-import android.os.Message
-
 interface LoginContract {
     interface View{
         fun displayMessage(message: String)

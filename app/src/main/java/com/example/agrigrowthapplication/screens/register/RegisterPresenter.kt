@@ -1,9 +1,6 @@
 package com.example.agrigrowthapplication.screens.register
 
 import com.example.agrigrowthapplication.data.UserInfo
-import com.example.agrigrowthapplication.screens.login.LoginActivity
-import com.example.agrigrowthapplication.utils.start
-
 class RegisterPresenter (private val view: RegisterContract.View, private val model: RegisterModel): RegisterContract.Presenter{
     override fun registerUser(user: UserInfo) {
 

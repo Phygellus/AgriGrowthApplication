@@ -25,11 +25,11 @@ class ProfileActivity: Activity() {
             start(DashboardActivity::class.java)
         }
         app().getUserInfo().let {
-            setEditTextText(R.id.edittextUsername, "${it.username}")
-            setEditTextText(R.id.edittextPassword, "${it.password}")
-            setEditTextText(R.id.edittextFirstname, "${it.firstname}")
-            setEditTextText(R.id.edittextLastname, "${it.lastname}")
-            setEditTextText(R.id.edittextLocation, "${it.location}")
+            setEditTextText(R.id.edittextUsername, it.username)
+            setEditTextText(R.id.edittextPassword, it.password)
+            setEditTextText(R.id.edittextFirstname, it.firstname)
+            setEditTextText(R.id.edittextLastname, it.lastname)
+            setEditTextText(R.id.edittextLocation, it.location)
         }
         val buttonEditSave = getButtonView(R.id.buttonEditSave)
         buttonEditSave.setOnClickListener {
